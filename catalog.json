@@ -1,0 +1,28 @@
+{
+  "stall": {
+    "notice": "实际出摊安排确认后将在此更新。",
+    "place": "",
+    "hours": "",
+    "contact": "",
+    "map": ""
+  },
+  "faq": [
+    {"id":"beginner","position":10,"question":"没有餐饮经验可以报名吗？","answer":"可以提交咨询，了解零基础的练习安排。"},
+    {"id":"fees","position":20,"question":"学费和课时怎么确定？","answer":"班型、实践场地、费用及包含的内容会在正式报名之前确认。"},
+    {"id":"supplies","position":30,"question":"会提供采购清单吗？","answer":"课程目录包含食材、设备和耗材选购。具体渠道和资料范围在开课前确认。"}
+  ],
+  "products": [
+    {"id":"chicken-foot","name":"招牌卤鸡爪","category":"荤菜","price":6,"unit":"个","tag":"招牌必点","heat":"微辣","description":"卤香浓郁，软糯入味。","image":"chicken-foot","active":true},
+    {"id":"duck-neck","name":"香辣卤鸭脖","category":"荤菜","price":18,"unit":"份","tag":"人气推荐","heat":"中辣","description":"切段卤透，越嚼越香。","image":"duck-neck","active":true},
+    {"id":"pig-trotter","name":"软糯卤猪脚","category":"荤菜","price":25,"unit":"份","tag":"软糯入味","heat":"不辣","description":"皮糯肉软，满口酱香。","image":"pig-trotter","active":true},
+    {"id":"kelp","name":"爽脆海带结","category":"素菜","price":8,"unit":"份","tag":"","heat":"微辣","description":"脆嫩咸鲜，清爽解腻。","image":"kelp","active":true},
+    {"id":"fish-tofu","name":"弹嫩鱼豆腐","category":"素菜","price":8,"unit":"份","tag":"","heat":"不辣","description":"鱼浆制品，咸香弹嫩。","image":"fish-tofu","active":true},
+    {"id":"rice-cake","name":"软糯卤年糕","category":"素菜","price":8,"unit":"份","tag":"","heat":"微辣","description":"糯韧有嚼劲，裹足卤汁。","image":"rice-cake","active":true},
+    {"id":"cabbage","name":"鲜甜卤白菜","category":"素菜","price":6,"unit":"份","tag":"","heat":"不辣","description":"菜叶鲜甜，吸饱卤汁。","image":"cabbage","active":true},
+    {"id":"duck-foot","name":"香辣卤鸭爪","category":"荤菜","price":8,"unit":"个","tag":"","heat":"中辣","description":"筋道耐嚼，辛香入味。","image":"duck-foot","active":true},
+    {"id":"duck-tongue","name":"酱香卤鸭舌","category":"荤菜","price":22,"unit":"份","tag":"限量","heat":"微辣","description":"细嫩鲜香，一口一个。","image":"duck-tongue","active":true},
+    {"id":"fried-foot","name":"酥香卤炸鸡爪","category":"卤炸","price":16,"unit":"份","tag":"卤后现炸","heat":"微辣","description":"先卤后炸，外酥里糯。","image":"fried-foot","active":true},
+    {"id":"fried-neck","name":"香辣炸鸭脖","category":"卤炸","price":20,"unit":"份","tag":"卤后现炸","heat":"中辣","description":"椒香酥脆，带一点回甜。","image":"fried-neck","active":true},
+    {"id":"fried-cake","name":"金脆炸年糕","category":"卤炸","price":10,"unit":"份","tag":"卤后现炸","heat":"不辣","description":"外层金脆，里头软糯。","image":"fried-cake","active":true}
+  ]
+}
