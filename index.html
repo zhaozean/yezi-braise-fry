@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf6ee">
+  <meta name="description" content="叶子卤炸，查看荤素与卤炸菜单，体验自提预订和摆摊学徒咨询。">
+  <title>叶子卤炸 · YEZI BRAISE & FRY</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="叶子卤炸首页">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M24.5 6.2C16 7.3 9 9.3 8.1 17.1c-.5 4.2 2 7.3 5.9 7.1 7.5-.3 10.5-8.8 10.5-18Z" fill="currentColor"/><path d="M6.5 26c3.6-5.6 7.4-9.2 13.1-13.4" stroke="#ae3023" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+        <span><strong>叶子卤炸</strong><small>YEZI BRAISE &amp; FRY</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="主导航"></nav>
+      <button class="header-bag" type="button" data-cart><span data-icon="cart"></span><span>购物车</span><b data-count>0</b></button>
+    </div>
+  </header>
+
+  <main id="main" class="shell"><p class="loading">正在加载菜单…</p></main>
+
+  <footer class="site-footer shell"><a href="#home">叶子卤炸</a><span>首版体验 · 部分菜品图为示意图</span><button type="button" data-privacy>信息使用说明</button></footer>
+  <nav class="mobile-nav" aria-label="手机导航"></nav>
+  <dialog id="sheet" aria-labelledby="sheet-title"><div id="sheet-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
