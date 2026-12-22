@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>叶子卤炸 · 现场定位</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./locate.js"></script>
+</head>
+<body>
+  <main class="shell page">
+    <section class="block">
+      <h2>采集摊位坐标</h2>
+      <p>站在实际取餐位置，开启手机的精确位置权限，再开始采集。坐标只显示在本页，复制后可粘贴到门店后台。</p>
+      <div class="actions">
+        <button class="button" type="button" id="start">开始定位</button>
+        <button class="button light" type="button" id="copy" hidden>复制坐标</button>
+      </div>
+      <p id="status" role="status"></p>
+      <label id="result" hidden>经度, 纬度（WGS84）<input id="position" readonly></label>
+    </section>
+  </main>
+</body>
+</html>
